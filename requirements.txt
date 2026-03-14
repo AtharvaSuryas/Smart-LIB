@@ -1,0 +1,6 @@
+watchdog==3.0.0
+requests==2.31.0
+PyPDF2==3.0.1
+pytesseract==0.3.10
+python-magic==0.4.27
+rich==13.7.0
